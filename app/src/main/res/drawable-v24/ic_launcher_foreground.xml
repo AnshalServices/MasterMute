@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="512"
+    android:viewportHeight="512">
+
+    <group
+        android:pivotX="256"
+        android:pivotY="256"
+        android:scaleX="0.65"
+        android:scaleY="0.65">
+
+        <!-- Shackle -->
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M180,220 V170 C180,110 215,76 256,76 C297,76 332,110 332,170 V220"
+            android:strokeWidth="28"
+            android:strokeColor="#F8FAFC"
+            android:strokeLineCap="round" />
+
+        <!-- Lock Body -->
+        <path
+            android:fillColor="#F8FAFC"
+            android:pathData="M176,210h160c19.9,0 36,16.1 36,36v138c0,19.9 -16.1,36 -36,36H176c-19.9,0 -36,-16.1 -36,-36V246c0,-19.9 16.1,-36 36,-36z"/>
+
+        <!-- Speaker -->
+        <path
+            android:fillColor="#1E293B"
+            android:pathData="M215,290 L245,290 L275,265 L275,365 L245,340 L215,340 Z"/>
+
+        <!-- Mute Cross -->
+        <path
+            android:pathData="M305,285 L350,330"
+            android:strokeWidth="18"
+            android:strokeColor="#EF4444"
+            android:strokeLineCap="round" />
+        <path
+            android:pathData="M350,285 L305,330"
+            android:strokeWidth="18"
+            android:strokeColor="#EF4444"
+            android:strokeLineCap="round" />
+
+    </group>
+
+</vector>

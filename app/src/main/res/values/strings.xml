@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">Master Mute</string>
+    <string name="activity_label">Mute</string>
+
+    <string name="toast_muted">Muted</string>
+    <string name="toast_unmuted">Unmuted</string>
+    <string name="toast_not_activated">Activate Dhizuku as device owner first</string>
+    <string name="toast_permission_required">Please grant Dhizuku permission</string>
+    <string name="toast_dhizuku_not_installed">Dhizuku is not installed</string>
+    <string name="toast_failed">Operation failed</string>
+
+    <string name="notification_channel_name">Mute status</string>
+    <string name="notification_title">Muted</string>
+    <string name="notification_text">Tap to unmute</string>
+
+    <string name="toast_launcher_hidden">Launcher icon hidden</string>
+    <string name="toast_launcher_shown">Launcher icon restored</string>
+</resources>

@@ -1,0 +1,9 @@
+[versions]
+agp = "9.5.3"
+api = "2.8.0"
+
+[plugins]
+agp-app = { id = "com.android.application", version.ref = "agp" }
+
+[libraries]
+api = { group = "io.github.iamr0s", name = "Dhizuku-API", version.ref = "api" }

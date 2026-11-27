@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="activity_label">음소거</string>
+    <string name="toast_muted">음소거했습니다</string>
+    <string name="toast_unmuted">음소거를 해제했습니다</string>
+    <string name="toast_not_activated">Dhizuku를 기기 소유자로 활성화해 주세요</string>
+    <string name="toast_permission_required">Dhizuku 권한을 허용해 주세요</string>
+    <string name="toast_dhizuku_not_installed">Dhizuku가 설치되어 있지 않습니다</string>
+    <string name="toast_failed">처리에 실패했습니다</string>
+
+    <string name="notification_channel_name">음소거 상태</string>
+    <string name="notification_title">음소거 중</string>
+    <string name="notification_text">탭하여 음소거 해제</string>
+
+    <string name="toast_launcher_hidden">런처 아이콘을 숨겼습니다</string>
+    <string name="toast_launcher_shown">런처 아이콘을 다시 표시했습니다</string>
+</resources>

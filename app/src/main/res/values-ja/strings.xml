@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="activity_label">ミュート</string>
+    <string name="toast_muted">ミュートしました</string>
+    <string name="toast_unmuted">ミュートを解除しました</string>
+    <string name="toast_not_activated">Dhizuku をデバイスオーナーとして有効化してください</string>
+    <string name="toast_permission_required">Dhizuku の権限を許可してください</string>
+    <string name="toast_dhizuku_not_installed">Dhizuku がインストールされていません</string>
+    <string name="toast_failed">処理に失敗しました</string>
+
+    <string name="notification_channel_name">ミュート状態</string>
+    <string name="notification_title">ミュート中</string>
+    <string name="notification_text">タップするとミュートを解除します</string>
+
+    <string name="toast_launcher_hidden">ランチャーを非表示にしました</string>
+    <string name="toast_launcher_shown">ランチャーを再表示しました</string>
+</resources>

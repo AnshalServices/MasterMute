@@ -1,0 +1,9 @@
+/.gradle/
+/local.properties
+/.idea/
+/app/build/
+/build/
+/app/debug/
+/app/release/
+/.vscode/
+.DS_Store
